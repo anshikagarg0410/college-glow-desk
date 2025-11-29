@@ -1,6 +1,6 @@
 
 
-# IGDTUW Glow Desk
+# Studyhub IGDTUW
 
 ### Your one-stop platform for academic resources, CGPA calculator, scholarships, internships, and career opportunities.
 
