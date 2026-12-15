@@ -384,16 +384,15 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import Navigation from "@/components/Navigation";
 import collegeBackground from "@/assets/image.png";
+import "./Home.css";
 
 import {
   BookOpen,
   Calculator,
-  Trophy,
-  Briefcase,
   Crown,
   ArrowRight,
   GraduationCap,
-  Users // Added icon for societies
+  Users
 } from "lucide-react";
 
 const Home = () => {
@@ -407,8 +406,8 @@ const Home = () => {
       title: "Academic Resources",
       description: "Notes, PDFs, tutorials, PYQs, and YouTube links for all subjects",
       href: "/academic",
-      color: "bg-indigo-500",
-      iconColor: "text-indigo-500",
+      color: "bg-fuchsia-500",
+      iconColor: "text-fuchsia-500",
       premium: true
     },
     {
@@ -416,32 +415,23 @@ const Home = () => {
       title: "CGPA Calculator",
       description: "Calculate your CGPA easily with our intuitive calculator",
       href: "/cgpa-calculator",
-      color: "bg-blue-500",
-      iconColor: "text-blue-500",
+      color: "bg-violet-600",
+      iconColor: "text-violet-600",
       premium: true
     },
     {
-      icon: Trophy,
-      title: "Scholarships",
-      description: "Discover scholarship opportunities and application guidance",
-      href: "/scholarships",
-      color: "bg-yellow-500",
-      iconColor: "text-yellow-500",
-      premium: true
-    },
-    { // New feature object for Societies
       icon: Users,
       title: "Explore Societies",
       description: "Discover all the technical, cultural, and other societies at IGDTUW.",
       href: "/societies",
-      color: "bg-purple-500",
-      iconColor: "text-purple-500",
+      color: "bg-sky-500",
+      iconColor: "text-sky-500",
       premium: true
     }
   ];
 
   return (
-    <div className="min-h-screen bg-background dark:bg-gray-900">
+    <div className="min-h-screen bg-gradient-to-b from-fuchsia-50 via-violet-50 to-sky-50 dark:bg-gray-900">
       <Navigation />
 
       {/* Hero Section */}
@@ -457,17 +447,17 @@ const Home = () => {
         <div className="absolute max-w-6xl ml-8 lg:ml-16 px-6 py-20 z-10 mt-16 mb-0">
           <div className="text-left space-y-6">
             {/* Main Heading - StudyHub */}
-            <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-3 leading-none tracking-tight drop-shadow-2xl font-poppins">
+            <h1 className="land-title text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-3 leading-none tracking-tight drop-shadow-2xl font-poppins">
               StudyHub
             </h1>
             
             {/* Secondary Heading */}
-            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-semibold text-gray-100 mb-4 leading-tight drop-shadow-lg font-poppins">
+            <h2 className="land-subtitle text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-semibold text-gray-100 mb-4 leading-tight drop-shadow-lg font-poppins">
               Unlock Your Potential at IGDTUW
             </h2>
             
             {/* Description */}
-            <p className="text-lg md:text-xl lg:text-2xl text-gray-200 font-light mb-10 leading-relaxed max-w-2xl drop-shadow-md font-inter">
+            <p className="land-copy text-lg md:text-xl lg:text-2xl text-gray-200 font-light mb-10 leading-relaxed max-w-2xl drop-shadow-md font-inter">
               Your comprehensive resource center for academic excellence
             </p>
           </div>
@@ -475,7 +465,7 @@ const Home = () => {
           {/* Enhanced Buttons */}
           <div className="flex flex-col sm:flex-row gap-6 mt-12">
             <Link to="/academic">
-              <Button size="lg" className="bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white text-lg font-semibold px-12 py-4 rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 border-0 font-inter">
+              <Button size="lg" className="land-btn !bg-gradient-to-r !from-fuchsia-500 !to-violet-600 hover:!from-fuchsia-400 hover:!to-violet-500 !text-white text-lg font-semibold px-12 py-4 rounded-full shadow-2xl hover:shadow-3xl border-0 font-inter">
                 Explore Resources
                 <ArrowRight className="ml-3 h-5 w-5" />
               </Button>
@@ -484,7 +474,7 @@ const Home = () => {
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="border-2 border-white/90 text-gray-900 bg-white/95 hover:bg-white hover:text-gray-800 text-lg font-semibold px-12 py-4 rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 backdrop-blur-sm font-inter"
+                className="land-btn land-btn-late border-2 !border-fuchsia-200 !text-fuchsia-700 !bg-white hover:!bg-fuchsia-50 hover:!text-violet-700 text-lg font-semibold px-12 py-4 rounded-full shadow-2xl hover:shadow-3xl backdrop-blur-sm font-inter"
               >
                 Learn More
               </Button>
@@ -494,14 +484,14 @@ const Home = () => {
       </section>
 
       {/* Branches Section */}
-      <section className="py-32 px-6 bg-gradient-to-b from-gray-50 to-white dark:from-gray-800 dark:to-gray-900">
+      <section className="py-32 px-6 bg-gradient-to-b from-fuchsia-50 via-white to-violet-50 dark:from-gray-800 dark:to-gray-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white mb-8 leading-tight font-poppins">
+            <h2 className="land-heading text-4xl md:text-5xl lg:text-6xl font-bold text-violet-950 dark:text-white mb-8 leading-tight font-poppins">
               All Branches Covered
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-green-500 to-blue-500 mx-auto mb-8 rounded-full"></div>
-            <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-4xl mx-auto leading-relaxed font-inter">
+            <div className="land-rule w-24 h-1 bg-gradient-to-r from-fuchsia-500 via-violet-500 to-sky-400 mx-auto mb-8 rounded-full"></div>
+            <p className="text-xl md:text-2xl text-violet-800/80 dark:text-gray-300 max-w-4xl mx-auto leading-relaxed font-inter">
               Comprehensive resources for every engineering discipline at IGDTUW
             </p>
           </div>
@@ -511,7 +501,10 @@ const Home = () => {
               <Badge 
                 key={index} 
                 variant="secondary" 
-                className="text-lg font-semibold py-4 px-8 rounded-full bg-gradient-to-r from-gray-100 to-gray-200 dark:from-gray-700 dark:to-gray-800 text-gray-800 dark:text-white hover:from-green-100 hover:to-blue-100 dark:hover:from-green-800 dark:hover:to-blue-800 transition-all duration-300 hover:scale-110 shadow-lg hover:shadow-xl cursor-pointer font-inter"
+                className={`land-badge text-lg font-semibold py-4 px-8 rounded-full text-white shadow-lg hover:shadow-xl cursor-pointer font-inter ${
+                  ["bg-fuchsia-500", "bg-violet-600", "bg-sky-500", "bg-orange-500", "bg-rose-500", "bg-indigo-500", "bg-amber-500", "bg-pink-500"][index % 8]
+                }`}
+                style={{ animationDelay: `${index * 0.12}s, ${0.9 + index * 0.12}s` }}
               >
                 {branch}
               </Badge>
@@ -524,28 +517,35 @@ const Home = () => {
       <section className="py-24 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
-            <h2 className="text-5xl font-bold text-foreground mb-6">
+            <h2 className="land-heading text-5xl font-bold text-violet-950 dark:text-white mb-6">
               Everything You Need to Excel
             </h2>
-            <p className="text-2xl text-muted-foreground max-w-3xl mx-auto">
+            <p className="land-copy text-2xl text-fuchsia-700/80 max-w-3xl mx-auto">
               From academic resources to career opportunities
             </p>
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
             {features.map((feature, index) => (
-              <Card key={index} className="p-8 hover:shadow-academic transition-all duration-500 group cursor-pointer border-2 hover:border-primary/20 rounded-2xl">
+              <Card
+                key={index}
+                className="land-card p-8 group cursor-pointer border-2 border-fuchsia-100 hover:border-fuchsia-300 bg-white/90 rounded-2xl"
+                style={{ animationDelay: `${0.15 + index * 0.2}s, ${1.15 + index * 0.2}s` }}
+              >
                 <Link to={feature.href}>
                   <div className="flex items-start gap-6">
-                    <div className={`${feature.color} p-5 rounded-2xl group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                    <div
+                      className={`land-icon ${feature.color} p-5 rounded-2xl shadow-lg`}
+                      style={{ animationDelay: `${index * 0.22}s` }}
+                    >
                       <feature.icon className="h-10 w-10 text-white" />
                     </div>
                     <div className="flex-1">
                       <div className="flex items-center gap-3 mb-3">
-                        <h3 className="text-2xl font-semibold text-foreground">{feature.title}</h3>
-                        {feature.premium && <Crown className="h-5 w-5 text-yellow-500" />}
+                        <h3 className="text-2xl font-semibold text-violet-950">{feature.title}</h3>
+                        {feature.premium && <Crown className="land-crown h-5 w-5 text-amber-400" />}
                       </div>
-                      <p className="text-lg text-muted-foreground leading-relaxed">{feature.description}</p>
+                      <p className="text-lg text-violet-800/75 leading-relaxed">{feature.description}</p>
                     </div>
                   </div>
                 </Link>
@@ -556,15 +556,15 @@ const Home = () => {
       </section>
 
       {/* Footer */}
-      <footer className="bg-green-50 dark:bg-gray-800 border-t border-border py-12 px-4">
+      <footer className="bg-gradient-to-r from-fuchsia-100 via-violet-100 to-sky-100 dark:bg-gray-800 border-t border-fuchsia-200 py-12 px-4">
         <div className="max-w-7xl mx-auto text-center">
           <div className="flex items-center justify-center gap-3 mb-4">
-            <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-              <GraduationCap className="h-5 w-5 text-primary-foreground" />
+            <div className="land-footer-mark w-8 h-8 bg-gradient-to-br from-fuchsia-500 to-violet-600 rounded-lg flex items-center justify-center">
+              <GraduationCap className="h-5 w-5 text-white" />
             </div>
-            <h3 className="text-xl font-bold text-primary dark:text-white">StudyHub</h3>
+            <h3 className="land-heading text-xl font-bold text-fuchsia-700 dark:text-white">StudyHub</h3>
           </div>
-          <p className="text-muted-foreground text-sm">
+          <p className="text-violet-800/80 text-sm">
             Empowering students with comprehensive academic resources and opportunities.
           </p>
         </div>
