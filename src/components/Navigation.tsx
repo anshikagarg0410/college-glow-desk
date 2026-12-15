@@ -5,9 +5,6 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import {
   BookOpen,
   Calculator,
-  Crown,
-  Trophy,
-  Briefcase,
   Users,
   Menu,
   GraduationCap,
@@ -22,8 +19,6 @@ const Navigation = () => {
     { href: "/academic", label: "Academic Resources", icon: BookOpen },
     { href: "/cgpa-calculator", label: "CGPA Calculator", icon: Calculator },
     { href: "/societies", label: "Societies", icon: Users },
-    { href: "/scholarships", label: "Scholarships", icon: Trophy },
-    { href: "/hackathons", label: "Hackathons", icon: Crown },
   ];
 
   const NavItem = ({ href, label, icon: Icon }: any) => {
@@ -34,8 +29,8 @@ const Navigation = () => {
         to={href}
         className={`flex items-center gap-2 px-3 py-2 rounded-lg transition-all duration-200 ${
           isActive
-            ? "bg-primary text-primary-foreground shadow-academic"
-            : "hover:bg-accent hover:text-accent-foreground"
+            ? "bg-gradient-to-r from-fuchsia-500 to-violet-600 text-white shadow-md"
+            : "text-violet-800 hover:bg-fuchsia-100 hover:text-fuchsia-700"
         }`}
         onClick={() => setIsOpen(false)}
       >
@@ -46,17 +41,17 @@ const Navigation = () => {
   };
 
   return (
-    <nav className="bg-card/80 backdrop-blur-sm border-b border-border sticky top-0 z-50">
+    <nav className="bg-white/85 backdrop-blur-sm border-b border-fuchsia-100 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo and Site Title */}
           <Link to="/" className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-              <GraduationCap className="h-5 w-5 text-primary-foreground" />
+            <div className="w-8 h-8 bg-gradient-to-br from-fuchsia-500 to-violet-600 rounded-lg flex items-center justify-center">
+              <GraduationCap className="h-5 w-5 text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-primary">StudyHub</h1>
-              <p className="text-xs text-muted-foreground">
+              <h1 className="text-xl font-bold text-fuchsia-700">StudyHub</h1>
+              <p className="text-xs text-violet-500">
                 Technical College Resources
               </p>
             </div>

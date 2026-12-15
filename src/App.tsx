@@ -61,7 +61,6 @@ import CGPACalculator from "./pages/CGPACalculator";
 import SubjectResources from "./pages/SubjectResources";
 import ResourceDetail from "./pages/ResourceDetail";
 import NotFound from "./pages/NotFound";
-import ComingSoon from "./pages/ComingSoon";
 import AdminUpload from "./pages/AdminUpload";
 import About from "./pages/About";
 import ExploreSocieties from "./pages/ExploreSocieties";
@@ -87,9 +86,6 @@ const App = () => (
             element={<ResourceDetail />}
           />
           <Route path="/cgpa-calculator" element={<CGPACalculator />} />
-          <Route path="/scholarships" element={<ComingSoon />} />
-          {/* <Route path="/internships" element={<ComingSoon />} /> */}
-          <Route path="/hackathons" element={<ComingSoon />} />
           <Route path="/admin-upload" element={<AdminUpload />} />
           <Route path="/about" element={<About />} />
           <Route path="/societies" element={<ExploreSocieties />} />
