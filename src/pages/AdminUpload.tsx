@@ -43,9 +43,10 @@ const AdminUpload = () => {
       <Navigation />
       <div className="max-w-2xl mx-auto px-4 py-8">
         <Tabs defaultValue="resource">
-          <TabsList className="grid w-full grid-cols-2">
+          <TabsList className="grid w-full grid-cols-3">
             <TabsTrigger value="resource">Upload Resource</TabsTrigger>
             <TabsTrigger value="subjects">Manage Subjects</TabsTrigger>
+            <TabsTrigger value="scholarship">Add Scholarship</TabsTrigger>
           </TabsList>
           <TabsContent value="resource">
             <ResourceUploadForm />
@@ -53,6 +54,7 @@ const AdminUpload = () => {
           <TabsContent value="subjects">
             <ManageSubjects />
           </TabsContent>
+          {/* Scholarship form can be added here */}
         </Tabs>
       </div>
     </div>

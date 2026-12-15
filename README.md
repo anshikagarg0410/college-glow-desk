@@ -1,15 +1,16 @@
 
 
-# Studyhub IGDTUW
+# IGDTUW Glow Desk
 
-### Your one-stop platform for academic resources, CGPA calculator, societies, and career opportunities.
+### Your one-stop platform for academic resources, CGPA calculator, scholarships, internships, and career opportunities.
 
-This is a web application designed to provide comprehensive study resources for technical college students. It allows students to access notes, calculate their CGPA, and explore student societies. The project is built with the MERN stack (MongoDB, Express, React, Node.js) and utilizes Vite for a fast and modern development experience.
+This is a web application designed to provide comprehensive study resources for technical college students. It allows students to access notes, calculate their CGPA, and explore various opportunities like scholarships, internships, and hackathons. The project is built with the MERN stack (MongoDB, Express, React, Node.js) and utilizes Vite for a fast and modern development experience.
 
 ## Features
 
   * **Academic Resources:** Browse and download study materials for different branches, years, and subjects.
   * **CGPA Calculator:** Easily calculate your CGPA with a user-friendly interface.
+  * **Opportunities:** Stay updated with the latest scholarships, internships, and hackathons.
   * **Societies:** Explore and learn about various student societies.
   * **Admin Upload:** A dedicated interface for administrators to upload new resources.
 
