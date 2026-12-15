@@ -26,20 +26,20 @@ const ResourceCard = ({
   selectedBranch: string;
   selectedYear: string;
 }) => (
-  <Card className="p-6 border-2 border-fuchsia-100 bg-white/90 hover:border-violet-300 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between shadow-lg shadow-fuchsia-100/60">
+  <Card className="p-6 hover:shadow-academic transition-all duration-300 flex flex-col justify-between">
     <div>
       <div className="flex items-start justify-between mb-4">
         <div>
-          <h3 className="text-lg font-semibold mb-2 text-violet-950">{subject.name}</h3>
-          <Badge variant="secondary" className="mb-3 !bg-fuchsia-100 !text-fuchsia-700">
+          <h3 className="text-lg font-semibold mb-2">{subject.name}</h3>
+          <Badge variant="secondary" className="mb-3">
             {selectedBranch} - Year {selectedYear}
           </Badge>
         </div>
-        <BookOpen className="h-6 w-6 text-fuchsia-600" />
+        <BookOpen className="h-6 w-6 text-primary" />
       </div>
     </div>
     <div className="mt-4">
-      <Button asChild className="w-full !bg-gradient-to-r !from-fuchsia-500 !to-violet-600 hover:!from-fuchsia-400 hover:!to-violet-500 !text-white border-0">
+      <Button asChild className="w-full">
         <Link
           to={`/academic/${encodeURIComponent(
             selectedBranch
@@ -103,28 +103,28 @@ const AcademicResources = () => {
   }, [selectedBranch, selectedYear]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-fuchsia-50 via-violet-50 to-sky-100">
+    <div className="min-h-screen bg-background">
       <Navigation />
 
       <div className="max-w-7xl mx-auto px-4 py-8">
         {/* Header */}
         <div className="text-center mb-8">
           <div className="flex items-center justify-center gap-3 mb-4">
-            <GraduationCap className="h-10 w-10 text-fuchsia-600" />
-            <h1 className="text-4xl font-bold bg-gradient-to-r from-fuchsia-600 via-violet-600 to-sky-500 bg-clip-text text-transparent">
+            <GraduationCap className="h-10 w-10 text-primary" />
+            <h1 className="text-4xl font-bold text-foreground">
               Academic Resources
             </h1>
           </div>
-          <p className="text-xl text-violet-800/80">
+          <p className="text-xl text-muted-foreground">
             Access comprehensive study materials for all subjects and branches
           </p>
         </div>
 
         {/* Filters */}
-        <Card className="p-6 mb-8 border-fuchsia-100 bg-white/90 shadow-lg shadow-violet-100/70">
+        <Card className="p-6 mb-8">
           <div className="grid md:grid-cols-2 gap-4">
             <div>
-              <label className="text-sm font-medium mb-2 block text-violet-900">
+              <label className="text-sm font-medium mb-2 block">
                 Select Branch
               </label>
               <Select value={selectedBranch} onValueChange={setSelectedBranch}>
@@ -142,7 +142,7 @@ const AcademicResources = () => {
             </div>
 
             <div>
-              <label className="text-sm font-medium mb-2 block text-violet-900">
+              <label className="text-sm font-medium mb-2 block">
                 Select Year
               </label>
               <Select value={selectedYear} onValueChange={setSelectedYear}>
@@ -177,11 +177,11 @@ const AcademicResources = () => {
         ) : (
           subjects && ( // Add this check
             <Tabs defaultValue="sem1" className="space-y-6">
-              <TabsList className="grid w-full grid-cols-2 !bg-fuchsia-100">
-                <TabsTrigger value="sem1" className="data-[state=active]:!bg-gradient-to-r data-[state=active]:!from-fuchsia-500 data-[state=active]:!to-violet-600 data-[state=active]:!text-white">
+              <TabsList className="grid w-full grid-cols-2">
+                <TabsTrigger value="sem1">
                   Semester {parseInt(selectedYear) * 2 - 1}
                 </TabsTrigger>
-                <TabsTrigger value="sem2" className="data-[state=active]:!bg-gradient-to-r data-[state=active]:!from-fuchsia-500 data-[state=active]:!to-violet-600 data-[state=active]:!text-white">
+                <TabsTrigger value="sem2">
                   Semester {parseInt(selectedYear) * 2}
                 </TabsTrigger>
               </TabsList>
@@ -198,7 +198,7 @@ const AcademicResources = () => {
                       />
                     ))
                   ) : (
-                    <p className="col-span-3 text-center text-violet-700">
+                    <p className="col-span-3 text-center text-muted-foreground">
                       No subjects found for this semester.
                     </p>
                   )}
@@ -217,7 +217,7 @@ const AcademicResources = () => {
                       />
                     ))
                   ) : (
-                    <p className="col-span-3 text-center text-violet-700">
+                    <p className="col-span-3 text-center text-muted-foreground">
                       No subjects found for this semester.
                     </p>
                   )}
